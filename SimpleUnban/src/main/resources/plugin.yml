@@ -1,0 +1,15 @@
+name: SimpleUnban
+version: 1.0.0
+main: com.realjr.simpleunban.SimpleUnban
+api-version: '1.21'
+author: RealJR_25736
+description: Adds /unban for the server console and operators.
+commands:
+  unban:
+    description: Removes a Minecraft player-name ban.
+    usage: /unban <player>
+    permission: simpleunban.use
+permissions:
+  simpleunban.use:
+    description: Allows use of /unban.
+    default: op
